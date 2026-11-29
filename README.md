@@ -1,10 +1,19 @@
 
 [ata](https://heycakeysucks.atabook.org/) <--> [strawpage](https://cakepies.straw.page)
 
-tungtungtungsaparata
+c+h even when dni is on my name !!!
 
-<img width="1003" height="184" alt="6273" src="https://github.com/user-attachments/assets/6aacaa63-4ec0-4e33-9f66-93ec26d501f0" />
+i think i like coldified
+<img width="400" height="200" alt="509" src="https://github.com/user-attachments/assets/d75c0c57-541f-4feb-9d3d-dda6e7659938" />
 
-<img width="736" height="736" alt="7376" src="https://github.com/user-attachments/assets/f42bacc1-0360-420b-8017-dc4018fa169a" />
 
-abc to be this duo w me ,, credits to artisst
+https://github.com/user-attachments/assets/f22237a5-ad2d-44b2-8b77-063db96026fe
+
+
+<details>
+  <summary>nominations</summary>
+  
+  <img width="2560" height="248" alt="7496" src="https://github.com/user-attachments/assets/3a8d6190-dfb1-445e-9751-3dc1084c3d29" />
+<img width="2560" height="185" alt="7498" src="https://github.com/user-attachments/assets/04df45cc-a365-4690-9481-e6ca84000230" />
+<img width="2560" height="268" alt="7500" src="https://github.com/user-attachments/assets/f5e2807e-b8e0-411d-ba89-099ca82cc07f" />
+</details>
