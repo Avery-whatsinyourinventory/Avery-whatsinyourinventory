@@ -1,7 +1,6 @@
 
 [ata](https://heycakeysucks.atabook.org/) <--> [strawpage](https://cakepies.straw.page)
 
-[deco my tree](https://decomytree.net/t/tqkjczfg)
 
 c+h even when dni is on my name !!!
 
