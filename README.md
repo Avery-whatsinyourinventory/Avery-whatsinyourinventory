@@ -1,15 +1,9 @@
-
 [ata](https://heycakeysucks.atabook.org/) <--> [strawpage](https://cakepies.straw.page)
 
-im like (not)sigma's biggest fan trust,
+rmking . . . work in progress 
 
-c+h even when dni is on my name !!!
+<img width="1278" height="1000" alt="8186" src="https://github.com/user-attachments/assets/1458fd4c-f8c2-431d-b1e2-db77ae4d2f32" />
 
-i think i like coldified
-<img width="400" height="200" alt="509" src="https://github.com/user-attachments/assets/d75c0c57-541f-4feb-9d3d-dda6e7659938" />
-
-
-https://github.com/user-attachments/assets/f22237a5-ad2d-44b2-8b77-063db96026fe
 
 
 <details>
