@@ -7,6 +7,22 @@ rmking . . . work in progress
 
 
 <details>
+  <summary>byi </summary>
+  
+  • i am a they/them, please dont call me a feminine or masculine name or pronouns.
+
+  • please dont talk about sh or sui---- around me, i get uncomfortable easily
+ 
+  • dont join in me and my friends or others situations, it may make me feel pressured 
+
+  • i am very sensitive and i get pissed off easily, i dont mind you calling me "bitch" "chud" "idiot" , just dont go too harsh
+
+  four strikes and you're blocked, sorry 
+</details>
+
+
+
+<details>
   <summary>nominations</summary>
   
   <img width="2560" height="248" alt="7496" src="https://github.com/user-attachments/assets/3a8d6190-dfb1-445e-9751-3dc1084c3d29" />
